@@ -1,0 +1,210 @@
+{
+  "programme": {
+    "id": "programme",
+    "title": "TY Programme Statement",
+    "path": "documents/programme.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/5849acbf-0326-487a-beec-3db6b5878470/TY-Programme-Statement-ENG-INT.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "8d558bd93416d6fca93fb8815d1fb0a8e71bb0657b125b9153e7dc33d673b12b"
+  },
+  "student-voice": {
+    "id": "student-voice",
+    "title": "Engaging Student Voice in TY Planning (SPHE)",
+    "path": "documents/student-voice.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/f2cecccb-fcd9-4ee2-8e91-5fa3afb64a93/Student-voice-in-planning-TY-SPHE.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "bf383294307899fc232841bacfa2e57f76f19a6efd1569d9ceb751e76e18b54f"
+  },
+  "curriculum-negotiation": {
+    "id": "curriculum-negotiation",
+    "title": "Negotiated Curriculum — 10-Step Approach",
+    "path": "documents/curriculum-negotiation.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/58e0697e-d3a3-4e1b-a5cd-6b95c108571d/Negotiated-Curriculum-Planning-in-TY.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "5040f690cb330ab3534f38158c9f1c1ae66995d8245d8f04639cd52794b5d563"
+  },
+  "financial": {
+    "id": "financial",
+    "title": "Being Financially Literate",
+    "path": "documents/financial.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/6faaae48-99c7-4f25-85ce-b32ce0f949a2/TY-MM-Being-financially-literate.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "9ea6fa4530c8d1963a73a526587c00ef0ed8bcea9b3d206a7c79eaaff5a5119b"
+  },
+  "portfolio": {
+    "id": "portfolio",
+    "title": "Guidance for Portfolio Development",
+    "path": "documents/portfolio.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/9355efb5-5bcf-47ee-9e52-5c95c13636c0/Guidance-for-the-Portfolio-Development.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "6ca5bfa423df3d4a32d821ad1f95bad4b949b877103a5c40248c800fa7ced907"
+  },
+  "micro-guidance": {
+    "id": "micro-guidance",
+    "title": "Micro-module Template — Guidance",
+    "path": "documents/micro-guidance.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/99b2869a-ac83-49ca-9b8a-578ef5b89189/NCCA-TY-Guidance-for-the-Micro-module-template.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "88c7a7fe9b4c2188cf260865a07c3a5a854d7a322feb6fa35322adb1ae6777fe"
+  },
+  "micro-template": {
+    "id": "micro-template",
+    "title": "Micro-module Template — Editable Word",
+    "path": "documents/micro-template.docx",
+    "source": "https://www.curriculumonline.ie/getmedia/ae086ae8-b29e-496e-bc85-73a6cbaf3ef9/NCCA-TY-Micro-module-template.docx",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "7eef1ff369e398a157aa885d9f071a74bb12c0eb2d698249e7278521e8205503"
+  },
+  "curriculum": {
+    "id": "curriculum",
+    "title": "Reflecting on Our Curriculum — Resource",
+    "path": "documents/curriculum.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/1f3197c3-0f15-4712-a470-0c5e2118c6ef/Reflecting-on-our-Curriculum-resource-for-printing.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "730a8aab3cd67084e13223377e374a1eb784d0cefb46e3e27a246e3bd57b4efb"
+  },
+  "curriculum-exemplar": {
+    "id": "curriculum-exemplar",
+    "title": "Reflecting on Our Curriculum — Exemplar",
+    "path": "documents/curriculum-exemplar.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/cb8a1ed5-90e1-4574-a26a-88cd625d043e/Reflecting-on-our-Curriculum-exemplar.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "d17887ba8e8c46a4c05c35a90bccc69b2f630eb74c96bdcd6b5531efcd70175c"
+  },
+  "curriculum-word": {
+    "id": "curriculum-word",
+    "title": "Reflecting on Our Curriculum — Editable Word",
+    "path": "documents/curriculum-word.docx",
+    "source": "https://www.curriculumonline.ie/getmedia/57e8c2f2-d401-49d7-ab23-01e8279ed56e/Reflecting-on-our-Curriculum-resource-editable.docx",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "9ddb1563d5076f6813bdb3585be8c0865f51f948bd1b206231cd125ef8e6bedb"
+  },
+  "experiences": {
+    "id": "experiences",
+    "title": "Reflecting on Our Student Experiences — Resource",
+    "path": "documents/experiences.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/07db3fce-b6e2-4fb4-89c3-1821f46f6f8e/Reflecting-on-our-Student-Experiences-resource-for-printing.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "38ea1fea2d6e72288f1e4ba86d69613162d19e3438f8a6e094032dc2a147f375"
+  },
+  "experiences-exemplar": {
+    "id": "experiences-exemplar",
+    "title": "Reflecting on Our Student Experiences — Exemplar",
+    "path": "documents/experiences-exemplar.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/7f29770d-806b-4251-8f64-bc67077c6c7c/Reflecting-on-our-Student-Experiences-exemplar.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "ae0ba017abb90896c6c2c9e347091e8c96f57d902b4baf914e006241e53461ac"
+  },
+  "experiences-word": {
+    "id": "experiences-word",
+    "title": "Reflecting on Our Student Experiences — Editable Word",
+    "path": "documents/experiences-word.docx",
+    "source": "https://www.curriculumonline.ie/getmedia/54cc9f71-0df7-476e-9df8-dfdd412f168f/Reflecting-on-our-Student-Experiences-resource-editable.docx",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "e85069b6e0c704dc0bc04f921b4b89f9c912cb45eef892d731def27038a1e2a3"
+  },
+  "components": {
+    "id": "components",
+    "title": "Components Overview Table — Resource",
+    "path": "documents/components.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/f56dbf36-fecc-4807-a011-783ac6d3eecd/Components-Overview-Table-resource-for-printing.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "31839893c8b10943cbf43a16e2b059a18b5124a46c9c77724f7039bd09682098"
+  },
+  "components-exemplar": {
+    "id": "components-exemplar",
+    "title": "Components Overview Table — Exemplar",
+    "path": "documents/components-exemplar.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/79eb3980-454d-4892-a738-c4ce01b1cd25/Components-Overview-Table-exemplar.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "ef3e16a89669141a895f02c38602f3ec30e05c3b4eb521157697dff15d3c4b1d"
+  },
+  "components-word": {
+    "id": "components-word",
+    "title": "Components Overview Table — Editable Word",
+    "path": "documents/components-word.docx",
+    "source": "https://www.curriculumonline.ie/getmedia/0e5e972a-aef1-482e-b113-c28f2010ae1a/Components-Overview-Table-resource-editable.docx",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "5bad2190532271dfcf9a9691bb9a561f464753c667a00a0f1c8da08ead2adca3"
+  },
+  "sustainability": {
+    "id": "sustainability",
+    "title": "Actions for Sustainable Living",
+    "path": "documents/sustainability.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/8192021e-1a07-4b01-aa84-3d1019d9f5a1/TY-MM-Taking-Actions-for-Sustainable-Living.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "70662853ecf6cefc51824397d1c532e54accc4f095d87d979a078086f423ee09"
+  },
+  "work-experience": {
+    "id": "work-experience",
+    "title": "Learning from Work Experience",
+    "path": "documents/work-experience.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/5e2abce2-0090-4a63-8415-5113ae417338/TY-MM-Learning-from-Work-Experience.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "6f3eca888ce9c5a695d54386e98e2f12d9fe1499160270a1b4f38513a491bed7"
+  },
+  "career-foundations": {
+    "id": "career-foundations",
+    "title": "Career Foundations",
+    "path": "documents/career-foundations.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/b0a9aafa-14d1-49ae-968e-c4d990ae7001/TY-MM-Career-Foundations.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "0ef909762fbd97e63ae510f2db8f717131104ef05b5173271bf73e5663a8125e"
+  },
+  "journalism": {
+    "id": "journalism",
+    "title": "Journalism",
+    "path": "documents/journalism.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/48bae7ec-6559-41b7-995e-229cfd4bcbb9/TY-MM-Journalism.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "c25511796ddff505070dcfd3219ab652c37cb7649807eab42dec690e7c751724"
+  },
+  "podcasting": {
+    "id": "podcasting",
+    "title": "Podcasting",
+    "path": "documents/podcasting.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/0dfa7ad8-c733-43d8-8406-736617aeb891/TY-MM-Podcasting.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "c218a4cd57966c49dd4a4d2988229cb89f6b5855e3967540c400fc5905525aa7"
+  },
+  "news-literacy": {
+    "id": "news-literacy",
+    "title": "Developing News and Information Literacy",
+    "path": "documents/news-literacy.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/6420eb05-3873-479c-b55c-2d3db6b44858/TY-MM-Developing-news-and-information-literacy.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "d87029f533a877053dec5b989055279c8ff626e5c6b1e83801491872812ae78f"
+  },
+  "project-management": {
+    "id": "project-management",
+    "title": "Project Management",
+    "path": "documents/project-management.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/3e89d9c8-f087-4c3e-bf7b-cb2fa337eb83/TY-MM-Project-management.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "bd0549ae0902f381b491b7efcfe8c68187f07400521a586a5b493b55c15c0973"
+  },
+  "sphe-personal-development": {
+    "id": "sphe-personal-development",
+    "title": "Who Do You Want to Be? — Personal Development",
+    "path": "documents/sphe-personal-development.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/4f7fdfc6-14f8-4974-af80-fa5ac5ccccca/Who-do-you-want-to-be-SPHE-micro-module_Jan-13-2025.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "12568f4914006b97b73ef765233ed1ae04b8bba9e104a344a5d3648b75b9967a"
+  },
+  "sphe-communication": {
+    "id": "sphe-communication",
+    "title": "Communication Skills for Healthy Relationships",
+    "path": "documents/sphe-communication.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/dfda6cb2-e5f0-4374-8d8a-9740f6ee8b9c/Communication-skills-micro-module-Jan-13-2025.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "292c8507e8341fd50fcc39e51dac43f95acdbebec89c47117992e05b118c9aa5"
+  },
+  "sphe-screen": {
+    "id": "sphe-screen",
+    "title": "Relationships and Sexuality on Screen",
+    "path": "documents/sphe-screen.pdf",
+    "source": "https://www.curriculumonline.ie/getmedia/b26a8924-ca62-4961-a720-21405ed0f064/TY-micro-module-SPHE-ENG-for-publication.pdf",
+    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
+    "sha256": "897c17b9b0286e04b777b75a8b23e21fded66024ae2cf536b0c2157082ff32cc"
+  }
+}
