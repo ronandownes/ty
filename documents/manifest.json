@@ -36,8 +36,36 @@
     "title": "Guidance for Portfolio Development",
     "path": "documents/portfolio.pdf",
     "source": "https://www.curriculumonline.ie/getmedia/9355efb5-5bcf-47ee-9e52-5c95c13636c0/Guidance-for-the-Portfolio-Development.pdf",
-    "rights": "Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",
-    "sha256": "6ca5bfa423df3d4a32d821ad1f95bad4b949b877103a5c40248c800fa7ced907"
+    "rights": "Copyright NCCA. Well Connected added yellow highlights and navigation (V1). Original text unchanged. NCCA reuse terms apply, subject to third-party rights.",
+    "sha256": "60bd71116fd519d1affaf21908f017d432a12250de917b489a811ae526432e2f",
+    "highlights": {
+      "version": "V1",
+      "start": 6,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        19,
+        21
+      ],
+      "quick": {
+        "6": "What goes into a TY portfolio?",
+        "9": "What shows that a student has grown?",
+        "11": "How do students sum up their year?",
+        "15": "What? So what? Now what?"
+      }
+    }
   },
   "micro-guidance": {
     "id": "micro-guidance",

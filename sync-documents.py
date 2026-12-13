@@ -44,7 +44,23 @@ def fetch(item):
             tmp.replace(path)
         finally:
             tmp.unlink(missing_ok=True)
-    return dict(id=item["id"],title=item["title"],path=path.relative_to(root).as_posix(),source=item["url"],rights="Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+    record=dict(id=item["id"],title=item["title"],path=path.relative_to(root).as_posix(),source=item["url"],rights="Copyright NCCA; reproduced unchanged with attribution under NCCA reuse terms, subject to third-party rights.",sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+    if item["id"] == "portfolio":
+        # Derive the reading links from the annotated PDF. A fresh publisher
+        # download has no highlights and must retain the original attribution.
+        with fitz.open(path) as pdf:
+            pages = [p.number + 1 for p in pdf if any(p.annots(types=[fitz.PDF_ANNOT_HIGHLIGHT]))]
+            if pages and pdf.metadata["title"].startswith("TY Portfolio Development | Yellow highlights "):
+                version = pdf.metadata["title"].split()[-1]
+                quick = {}
+                for level, label, page in pdf.get_toc()[1:]:
+                    if level == 1:
+                        break
+                    if page in pages:
+                        quick[page] = re.sub(r"^p[.] [0-9]+ +", "", label)
+                record["highlights"] = dict(version=version, start=next(iter(quick), pages[0]), pages=pages, quick=quick)
+                record["rights"] = f"Copyright NCCA. Well Connected added yellow highlights and navigation ({version}). Original text unchanged. NCCA reuse terms apply, subject to third-party rights."
+    return record
 def safe(item):
     try:
         data=fetch(item)
@@ -57,6 +73,9 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
     entries=[x for x in pool.map(safe,[d for d in catalogue if d["id"] in allowed]) if x]
 (folder/"manifest.json").write_text(json.dumps({x["id"]:x for x in entries},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 escape=markup.escape
-rows="".join('<li><a href="'+escape(x["source"],quote=True)+'">'+escape(x["title"])+'</a> — Copyright NCCA; original document reproduced unchanged. </li>' for x in entries)
-(folder/"sources.html").write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TY document sources</title><style>body{font:16px/1.6 system-ui;max-width:850px;margin:2rem auto;padding:0 1rem}li{margin:.5rem 0}</style><h1>Document sources and copyright</h1><p>Local copies are attributed to the National Council for Curriculum and Assessment (NCCA), with original source URLs below. The files are reproduced unchanged. Reuse is subject to <a href="'+policy+'">NCCA reuse terms</a> and any third-party rights in individual documents. External modules remain linked to their publishers.</p><ol>'+rows+'</ol><p><a href="../">Return to TY library</a></p></html>',encoding="utf-8")
+def source_row(x):
+    note = escape(x["rights"]) if "highlights" in x else "Copyright NCCA; original document reproduced unchanged."
+    return '<li><a href="'+escape(x["source"],quote=True)+'">'+escape(x["title"])+'</a> — '+note+' </li>'
+rows="".join(source_row(x) for x in entries)
+(folder/"sources.html").write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TY document sources</title><style>body{font:16px/1.6 system-ui;max-width:850px;margin:2rem auto;padding:0 1rem}li{margin:.5rem 0}</style><h1>Document sources and copyright</h1><p>Local copies are attributed to the National Council for Curriculum and Assessment (NCCA), with original source URLs below. Any added highlights and navigation are identified below. Reuse is subject to <a href="'+policy+'">NCCA reuse terms</a> and any third-party rights in individual documents. External modules remain linked to their publishers.</p><ol>'+rows+'</ol><p><a href="../">Return to TY library</a></p></html>',encoding="utf-8")
 print(f"{len(entries)}/{len(allowed)} eligible documents mirrored; third-party modules retain publisher links.")
